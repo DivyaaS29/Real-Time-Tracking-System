@@ -1,0 +1,39 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+		 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+		 xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
+                             https://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+
+	<!-- Only coordinates and shared config -->
+	<groupId>com.order.tracking.system</groupId>
+	<artifactId>order-tracking-system</artifactId>
+	<version>0.0.1-SNAPSHOT</version>
+	<packaging>pom</packaging>
+
+	<!-- Use Spring Boot’s parent once, here -->
+	<parent>
+		<groupId>org.springframework.boot</groupId>
+		<artifactId>spring-boot-starter-parent</artifactId>
+		<version>3.5.3</version>
+		<relativePath/>
+	</parent>
+
+	<!-- All sub‑modules live here -->
+	<modules>
+		<module>auth-service</module>
+		<!-- add more modules later -->
+	</modules>
+
+	<!-- Common compiler / Lombok versions -->
+	<properties>
+		<java.version>17</java.version>               <!-- Spring Boot 3 needs ≥17 -->
+		<lombok.version>1.18.32</lombok.version>
+	</properties>
+
+	<!-- Optional: share plugin & dep versions -->
+	<dependencyManagement>
+		<dependencies>
+			<!-- nothing yet -->
+		</dependencies>
+	</dependencyManagement>
+</project>
